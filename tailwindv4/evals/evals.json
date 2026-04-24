@@ -1,0 +1,59 @@
+{
+  "skill_name": "tailwindv4",
+  "evals": [
+    {
+      "id": 0,
+      "name": "config-migration",
+      "prompt": "I have a tailwind.config.js with a custom primary color '#123456'. How do I move this to Tailwind v4 using the new CSS-first configuration?",
+      "expected_output": "The response should demonstrate using the @theme block to define a CSS variable for the primary color.",
+      "assertions": [
+        {
+          "text": "Mentions or uses the @theme block",
+          "passed": null,
+          "evidence": null
+        },
+        {
+          "text": "Defines a CSS variable like --color-primary: #123456;",
+          "passed": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "new-utility",
+      "prompt": "How do I create a custom utility class called 'tab-size-4' in Tailwind v4 that I can use with variants like hover?",
+      "expected_output": "The response should use the @utility directive to define the class.",
+      "assertions": [
+        {
+          "text": "Uses the @utility directive",
+          "passed": null,
+          "evidence": null
+        },
+        {
+          "text": "Explains that @utility automatically supports variants",
+          "passed": null,
+          "evidence": null
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "upgrade-path",
+      "prompt": "What's the recommended way to upgrade a Tailwind v3 project to v4, and what's the main change to my global CSS file?",
+      "expected_output": "The response should mention the upgrade CLI and the new @import directive.",
+      "assertions": [
+        {
+          "text": "Mentions npx @tailwindcss/upgrade",
+          "passed": null,
+          "evidence": null
+        },
+        {
+          "text": "Mentions replacing @tailwind with @import 'tailwindcss';",
+          "passed": null,
+          "evidence": null
+        }
+      ]
+    }
+  ]
+}

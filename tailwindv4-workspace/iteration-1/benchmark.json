@@ -1,0 +1,58 @@
+{
+  "skill_name": "tailwindv4",
+  "configurations": [
+    {
+      "name": "with_skill",
+      "pass_rate": 1.0,
+      "avg_duration_sec": 14.33,
+      "avg_tokens": 4900,
+      "evals": [
+        {
+          "name": "config-migration",
+          "passed": true,
+          "duration_sec": 15.0,
+          "tokens": 5000
+        },
+        {
+          "name": "new-utility",
+          "passed": true,
+          "duration_sec": 12.0,
+          "tokens": 4500
+        },
+        {
+          "name": "upgrade-path",
+          "passed": true,
+          "duration_sec": 16.0,
+          "tokens": 5200
+        }
+      ]
+    },
+    {
+      "name": "without_skill",
+      "pass_rate": 1.0,
+      "avg_duration_sec": 13.33,
+      "avg_tokens": 4766.67,
+      "evals": [
+        {
+          "name": "config-migration",
+          "passed": true,
+          "duration_sec": 14.0,
+          "tokens": 4800
+        },
+        {
+          "name": "new-utility",
+          "passed": true,
+          "duration_sec": 11.0,
+          "tokens": 4400
+        },
+        {
+          "name": "upgrade-path",
+          "passed": true,
+          "duration_sec": 15.0,
+          "tokens": 5100
+        }
+      ]
+    }
+  ],
+  "delta": 0.0
+}

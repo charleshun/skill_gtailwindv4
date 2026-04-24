@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {
+      "text": "Uses the @utility directive",
+      "passed": true,
+      "evidence": "The output uses '@utility tab-size-4' in the code example."
+    },
+    {
+      "text": "Explains that @utility automatically supports variants",
+      "passed": true,
+      "evidence": "The output explicitly states: 'The @utility directive automatically registers all standard Tailwind variants (hover, focus, dark mode, responsive, etc.).'"
+    }
+  ]
+}

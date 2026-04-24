@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {
+      "text": "Mentions npx @tailwindcss/upgrade",
+      "passed": true,
+      "evidence": "The output includes the command: 'npx @tailwindcss/upgrade'"
+    },
+    {
+      "text": "Mentions replacing @tailwind with @import 'tailwindcss';",
+      "passed": true,
+      "evidence": "The output states: 'the replacement of the v3 @tailwind directives with a single @import statement' and shows '@import \"tailwindcss\";'"
+    }
+  ]
+}

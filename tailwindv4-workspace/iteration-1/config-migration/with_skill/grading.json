@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {
+      "text": "Mentions or uses the @theme block",
+      "passed": true,
+      "evidence": "The output explicitly mentions: 'you now use the @theme block directly in your CSS' and includes it in the code example."
+    },
+    {
+      "text": "Defines a CSS variable like --color-primary: #123456;",
+      "passed": true,
+      "evidence": "The code block correctly defines: '--color-primary: #123456;'"
+    }
+  ]
+}

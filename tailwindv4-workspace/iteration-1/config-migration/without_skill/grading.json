@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {
+      "text": "Mentions or uses the @theme block",
+      "passed": true,
+      "evidence": "The output states: 'Customizations are now defined using standard CSS variables within a @theme block in your main CSS entry file' and uses it in the example."
+    },
+    {
+      "text": "Defines a CSS variable like --color-primary: #123456;",
+      "passed": true,
+      "evidence": "The code block provides: '--color-primary: #123456;'"
+    }
+  ]
+}

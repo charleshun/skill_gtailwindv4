@@ -1,0 +1,1 @@
+{"eval_id": 0, "eval_name": "config-migration", "prompt": "I have a tailwind.config.js with a custom primary color '#123456'. How do I move this to Tailwind v4 using the new CSS-first configuration?", "assertions": [{"text": "Mentions or uses the @theme block"}, {"text": "Defines a CSS variable like --color-primary: #123456;"}]}

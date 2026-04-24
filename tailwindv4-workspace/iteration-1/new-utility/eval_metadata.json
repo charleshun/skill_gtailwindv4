@@ -1,0 +1,1 @@
+{"eval_id": 1, "eval_name": "new-utility", "prompt": "How do I create a custom utility class called 'tab-size-4' in Tailwind v4 that I can use with variants like hover?", "assertions": [{"text": "Uses the @utility directive"}, {"text": "Explains that @utility automatically supports variants"}]}

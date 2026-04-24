@@ -1,0 +1,14 @@
+{
+  "expectations": [
+    {
+      "text": "Uses the @utility directive",
+      "passed": true,
+      "evidence": "The output uses '@utility tab-size-4' in the code example."
+    },
+    {
+      "text": "Explains that @utility automatically supports variants",
+      "passed": true,
+      "evidence": "The output states: 'In Tailwind v4, any utility defined with the @utility directive automatically supports all variants'"
+    }
+  ]
+}

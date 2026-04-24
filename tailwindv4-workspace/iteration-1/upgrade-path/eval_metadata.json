@@ -1,0 +1,1 @@
+{"eval_id": 2, "eval_name": "upgrade-path", "prompt": "What's the recommended way to upgrade a Tailwind v3 project to v4, and what's the main change to my global CSS file?", "assertions": [{"text": "Mentions npx @tailwindcss/upgrade"}, {"text": "Mentions replacing @tailwind with @import 'tailwindcss';"}]}
